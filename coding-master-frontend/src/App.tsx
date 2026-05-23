@@ -54,7 +54,7 @@ export default function App() {
   );
   const [isSyncing, setIsSyncing] = useState(false);
   const [syncHistory, setSyncHistory] = useState<string[]>([]);
-  const [sandboxProfile, setSandboxProfile] =
+  const [_sandboxProfile, setSandboxProfile] =
     useState<SandboxInitResponse | null>(null);
 
   // ── Calibration panel ───────────────────────────────────────────────────
